@@ -7,7 +7,7 @@
 <p align="left"> 🕸️ He/Him only. -14, +18 DNI. ♏︎ </p>
 
 <p align="left">
-<a href="https://carnivorousarachnid.straw.page/">Strawpage >::::) </a>
+<a href="https://synchronizeyourwatches.straw.page/">Strawpage >::::) </a>
 </p>
 
 
@@ -45,7 +45,7 @@
 
 <br>
 <p align="left">
-<img src="https://i.pinimg.com/736x/40/70/63/4070636bce678b06360d7cc70ac3affb.jpg">
+<img src="https://media.tenor.com/_klg2znTXC8AAAAC/vriska-homestuck.gif"
 </p>
 <br>
 <p align="left"> X-TRA!! Discord is @dessertful !! Feel free to add! <33333333
