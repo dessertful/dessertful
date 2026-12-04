@@ -9,6 +9,8 @@
 
 <p align="left"> V2 selfshipper. I don't care about the whole "doubles" thing, so feel free to interact. </p>
 
+<p align="left"> Not a fictionkin, I just associate myself with both Mirage and V1. </p>
+
 <p align="left">
 <a href="https://heavenpiercesher.straw.page/">My Strawpage. It's pretty bright. </a>
 </p>
